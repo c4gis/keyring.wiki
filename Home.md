@@ -7,3 +7,6 @@ This is basically a list of links used as resources when researching usage of ke
 * Blog - [Use keyring to store your credentials](https://alexwlchan.net/2016/11/you-should-use-keyring/)
 * SO - [How is python-keyring implemented on Windows?](https://stackoverflow.com/questions/14756352/how-is-python-keyring-implemented-on-windows)
 * Video - [Keyring library usage](https://www.youtube.com/watch?v=6Yur8Vvlouo&t=1s)
+
+A bridge too far - resources about related libraries or functionality that will typically not be used
+* [keyrings.cryptfile](https://pypi.org/project/keyrings.cryptfile/)
